@@ -18,6 +18,8 @@ let g:ctrlp_cmd = 'CtrlP'
 
 "let g:tagbar_width = 30
 
+let g:gitgutter_map_keys = 0  " Disable gitgutter key mappings
+
 " plugins
 call plug#begin('~/.vim/plugged')
 
@@ -28,6 +30,7 @@ Plug 'majutsushi/tagbar'
 Plug 'vim-airline/vim-airline'
 "Plug 'junegunn/fzf', { 'dir': '~/.fzf', 'do': './install --all' }
 Plug 'tpope/vim-surround'
+Plug 'airblade/vim-gitgutter'
 
 " syntax checking
 Plug 'dense-analysis/ale'
@@ -158,6 +161,12 @@ if has('gui_running')
     set guifont=Consolas:h10:cDEFAULT
   endif
 endif
+
+" colourscheme overrides must be after 'colorscheme' and 'syntax'
+highlight CursorLineNr gui=NONE cterm=NONE term=NONE
+highlight GitGutterAdd    guifg=#000000 guibg=#b9ca4a ctermfg=16 ctermbg=148
+highlight GitGutterChange guifg=#000000 guibg=#e7c547 ctermfg=16 ctermbg=184
+highlight GitGutterDelete guifg=#000000 guibg=#d54e53 ctermfg=16 ctermbg=167
 
 map W w
 map j gj
