@@ -19,6 +19,7 @@ let g:ctrlp_cmd = 'CtrlP'
 "let g:tagbar_width = 30
 
 let g:gitgutter_map_keys = 0  " Disable gitgutter key mappings
+let g:gitgutter_diff_base = 'HEAD'  " Show both staged and unstaged changes
 
 " plugins
 call plug#begin('~/.vim/plugged')
