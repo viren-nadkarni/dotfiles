@@ -10,6 +10,9 @@
   },
   "animations": true,
   "mouse": false,
+  "prompt": {
+    "paste": "full"
+  },
   "attention": {
     "notifications": true,
     "sound": true,
